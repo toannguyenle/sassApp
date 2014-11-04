@@ -16,3 +16,5 @@
 /tmp
 /vendor/.git
 /vendor/bundle
+config.bat
+node_modules
